@@ -1,2 +1,2 @@
-Welcome to the my_scraping_tool wiki!
+- [[設定ファイル一覧]]
 - [[アプリケーション一覧]]
